@@ -1,0 +1,11 @@
+# Python virtual environment
+myvenv/
+
+# Scraped data
+GMaps_Data/
+
+# Python cache files
+__pycache__/
+
+# Environment variables
+.env
